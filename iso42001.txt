@@ -1,0 +1,16 @@
+********************
+ISO 42001
+********************
+Annex A deserves particular attention.
+It contains 38 reference controls organised into nine areas:
+1. Policies related to AI.
+2. Internal organisation.
+3. Resources for AI systems.
+4. Assessing impacts of AI systems.
+5. AI system lifecycle.
+6. Data for AI systems.
+7. Information for interested parties.
+8. Use of AI systems.
+9. Third-party and customer relationships.
+
+------ Update ----------------------------
